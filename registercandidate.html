@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Candidate - Online Voting</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images.png" alt="ECP Logo">
+        <h1>Online Voting System</h1>
+    </header>
+
+    <main class="container">
+        <h2>Register Candidate (Admin)</h2>
+        <form id="candidateRegForm">
+            <div class="form-group">
+                <label>Candidate Name</label>
+                <input type="text" id="candName" required>
+            </div>
+            <div class="form-group">
+                <label>Party Name</label>
+                <input type="text" id="candParty" required>
+            </div>
+             <div class="form-group">
+                <label>Candidate CNIC</label>
+                <input type="number" id="candCnic" required>
+            </div>
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" id="candAge" min="25" required>
+            </div>
+            <div class="form-group">
+                <label>Image Filename (e.g., photo.jpg)</label>
+                <input type="text" id="candImg" placeholder="image.jpg">
+            </div>
+            <button type="submit" class="btn">Add Candidate</button>
+            <a href="index.html" class="link">Finish & Back</a>
+        </form>
+    </main>
+</body>
+</html>

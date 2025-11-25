@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Voter - Online Voting</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images.png" alt="ECP Logo">
+        <h1>Online Voting System</h1>
+    </header>
+
+    <main class="container">
+        <h2>Register New Voter</h2>
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="regName" required>
+            </div>
+            <div class="form-group">
+                <label>CNIC (without dashes)</label>
+                <input type="number" id="regCnic" required>
+            </div>
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" id="regAge" min="18" required>
+            </div>
+            <div class="form-group">
+                <label>Set Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="regPass" required>
+                    <span class="toggle-password" onclick="togglePass('regPass')">Show</span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="regConfirmPass" required>
+                    <span class="toggle-password" onclick="togglePass('regConfirmPass')">Show</span>
+                </div>
+            </div>
+            <button type="submit" class="btn">Register Voter</button>
+            <a href="index.html" class="link">Back to Home</a>
+        </form>
+    </main>
+</body>
+</html>

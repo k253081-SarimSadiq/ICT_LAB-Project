@@ -1,0 +1,154 @@
+/* --- CSS STYLES --- */
+:root {
+    --primary-green: #006600; /* Pakistan Green */
+    --dark-green: #004d00;
+    --light-green: #f0fdf4;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-green);
+    background-image: url('images.png'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 50%;
+    background-blend-mode: overlay;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(255, 255, 255, 0.92);
+    z-index: -1;
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+    color: var(--white);
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+header img {
+    height: 80px;
+    width: auto;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+header h1 { margin: 0; font-size: 1.8rem; text-transform: uppercase; }
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--primary-green);
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: var(--primary-green);
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group { margin-bottom: 15px; }
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: var(--dark-green);
+}
+
+input[type="text"], input[type="number"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; 
+}
+
+.password-wrapper { position: relative; }
+.toggle-password {
+    position: absolute;
+    right: 10px; top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 0.8rem; color: #666;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: var(--primary-green);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none; 
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.btn:hover { background: var(--dark-green); }
+.btn-secondary { background: #666; }
+.btn-secondary:hover { background: #444; }
+.btn-danger { background: #dc3545; }
+.btn-danger:hover { background: #b02a37; }
+
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: var(--primary-green);
+    text-decoration: none;
+}
+
+.ballot-item, .result-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.ballot-item:hover { background-color: #f9f9f9; }
+
+.candidate-info { display: flex; align-items: center; gap: 15px; }
+.candidate-img {
+    width: 60px; height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--primary-green);
+}
+.candidate-details { display: flex; flex-direction: column; }
+.candidate-name { font-weight: bold; }
+.candidate-party { font-size: 0.85rem; color: #666; }
+.vote-count { font-weight: bold; color: var(--primary-green); font-size: 1.2rem; }
+
+.hidden { display: none; }
+.error-msg { color: #dc3545; display: none; margin-bottom: 10px; }
